@@ -20,8 +20,6 @@ O código destes é privado:
 - **Memória para agentes de IA:** ambiente que dá a assistentes como o Claude Code acesso a notas pessoais, com busca por significado e automações.
 - **Casa conectada:** Home Assistant integrado à Alexa, com automações e serviços próprios.
 
-Públicos, de 2016: [app iOS](https://github.com/fabiosuenaga/curitibaVegana-app) e [backend](https://github.com/fabiosuenaga/curitibaVegana-backend) de um guia vegano de Curitiba.
-
 ## Formação e certificações
 
 Salesforce Platform Developer I e Platform App Builder · MBA em Business Intelligence (FIAP) · Ciência da Computação (Unicentro)

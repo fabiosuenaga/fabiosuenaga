@@ -20,8 +20,6 @@ The code for these is private:
 - **Memory for AI agents:** an environment that gives assistants such as Claude Code access to personal notes, with semantic search and automations.
 - **Smart home:** Home Assistant integrated with Alexa, with custom automations and self-hosted services.
 
-Public, from 2016: the [iOS app](https://github.com/fabiosuenaga/curitibaVegana-app) and [backend](https://github.com/fabiosuenaga/curitibaVegana-backend) of a vegan guide to Curitiba (documentation in Portuguese).
-
 ## Education and certifications
 
 Salesforce Platform Developer I and Platform App Builder · MBA in Business Intelligence (FIAP) · Computer Science (Unicentro)
