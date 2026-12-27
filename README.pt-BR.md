@@ -1,4 +1,4 @@
-# Fabio Suenaga
+# Fabio Sato Suenaga
 
 [English](README.md) | Português
 
