@@ -10,7 +10,7 @@ Trabalho com Salesforce desde 2016 e participei de projetos para mais de 15 empr
 
 - **Salesforce:** Apex, LWC, Aura, SOQL, Experience Cloud
 - **Dados:** SQL, MySQL Cluster, Pentaho, ETL, data warehouse
-- **Também uso:** Python, JavaScript, Linux, Docker, ESP32
+- **Também uso:** Python, JavaScript, Perl, Bash, Linux, Docker, ESP32
 
 ## Projetos pessoais
 
