@@ -1,4 +1,4 @@
-# Fabio Sato Suenaga
+# Fabio Sato Suenaga (aka Sato)
 
 English | [Português](README.pt-BR.md)
 
