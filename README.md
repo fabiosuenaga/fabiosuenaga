@@ -1,27 +1,29 @@
 # Fabio Suenaga
 
-Desenvolvedor Salesforce full-stack em Curitiba, com experiência que vai da arquitetura ao deploy. Hoje trabalho na Wellhub com Apex, LWC, SOQL e integrações, e uso o Claude para desenvolver e para criar soluções que facilitam o desenvolvimento.
+English | [Português](README.pt-BR.md)
 
-Trabalho com Salesforce desde 2016 e participei de projetos para mais de 15 empresas, como Itaú, XP Investimentos, Heineken, Claro e Raízen. Antes disso, trabalhei com bancos de dados e Business Intelligence.
+Full-stack Salesforce developer based in Curitiba, Brazil, with experience from architecture to deployment. I currently work at Wellhub with Apex, LWC, SOQL and integrations, and I use Claude both to write code and to build solutions that make development easier.
 
-## Tecnologias
+I have worked with Salesforce since 2016, on projects for more than 15 companies, including Itaú, XP Investimentos, Heineken, Claro and Raízen. Before that, I worked with databases and Business Intelligence.
+
+## Technologies
 
 - **Salesforce:** Apex, LWC, Aura, SOQL, Experience Cloud
-- **Dados:** SQL, ETL, data warehouse
-- **Também uso:** Python, JavaScript, Linux, Docker, ESP32
+- **Data:** SQL, ETL, data warehousing
+- **Also:** Python, JavaScript, Linux, Docker, ESP32
 
-## Projetos pessoais
+## Personal projects
 
-O código destes é privado:
+The code for these is private:
 
-- **Plataforma conectada para carros (em desenvolvimento):** um ESP32 central funciona como hub: lê os dados do carro pela rede CAN e os transmite por Bluetooth Low Energy (BLE) aos dispositivos ligados a ele. Já tenho em Python a leitura e a análise dos dados, com painel web configurável.
-- **Memória para agentes de IA:** ambiente que dá a assistentes como o Claude Code acesso a notas pessoais, com busca por significado e automações.
-- **Casa conectada:** Home Assistant integrado à Alexa, com automações e serviços próprios.
+- **Connected car platform (in development):** a central ESP32 acts as a hub: it reads the car's data from the CAN bus and sends it over Bluetooth Low Energy (BLE) to the devices connected to it. The data reading and analysis already work in Python, with a configurable web dashboard.
+- **Memory for AI agents:** an environment that gives assistants such as Claude Code access to personal notes, with semantic search and automations.
+- **Smart home:** Home Assistant integrated with Alexa, with custom automations and self-hosted services.
 
-Públicos, de 2016: [app iOS](https://github.com/fabiosuenaga/curitibaVegana-app) e [backend](https://github.com/fabiosuenaga/curitibaVegana-backend) de um guia vegano de Curitiba.
+Public, from 2016: the [iOS app](https://github.com/fabiosuenaga/curitibaVegana-app) and [backend](https://github.com/fabiosuenaga/curitibaVegana-backend) of a vegan guide to Curitiba (documentation in Portuguese).
 
-## Formação e certificações
+## Education and certifications
 
-Salesforce Platform Developer I e Platform App Builder · MBA em Business Intelligence (FIAP) · Ciência da Computação (Unicentro)
+Salesforce Platform Developer I and Platform App Builder · MBA in Business Intelligence (FIAP) · Computer Science (Unicentro)
 
 [LinkedIn](https://www.linkedin.com/in/fsuenaga)
