@@ -4,12 +4,12 @@
 
 Desenvolvedor Salesforce full-stack em Curitiba, com experiência que vai da arquitetura ao deploy. Hoje trabalho na Wellhub com Apex, LWC, SOQL e integrações, e uso o Claude para desenvolver e para criar soluções que facilitam o desenvolvimento.
 
-Trabalho com Salesforce desde 2016 e participei de projetos para mais de 15 empresas, como Itaú, XP Investimentos, Heineken, Claro e Raízen. Antes disso, trabalhei com bancos de dados e Business Intelligence.
+Trabalho com Salesforce desde 2016 e participei de projetos para mais de 15 empresas, como Itaú, XP Investimentos, Heineken, Claro e Raízen. Antes disso, trabalhei com bancos de dados e Business Intelligence (BI), administrando MySQL Cluster e usando Pentaho. Também tenho MBA em BI.
 
 ## Tecnologias
 
 - **Salesforce:** Apex, LWC, Aura, SOQL, Experience Cloud
-- **Dados:** SQL, ETL, data warehouse
+- **Dados:** SQL, MySQL Cluster, Pentaho, ETL, data warehouse
 - **Também uso:** Python, JavaScript, Linux, Docker, ESP32
 
 ## Projetos pessoais

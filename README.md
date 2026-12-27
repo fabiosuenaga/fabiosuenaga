@@ -4,12 +4,12 @@ English | [Português](README.pt-BR.md)
 
 Full-stack Salesforce developer based in Curitiba, Brazil, with experience from architecture to deployment. I currently work at Wellhub with Apex, LWC, SOQL and integrations, and I use Claude both to write code and to build solutions that make development easier.
 
-I have worked with Salesforce since 2016, on projects for more than 15 companies, including Itaú, XP Investimentos, Heineken, Claro and Raízen. Before that, I worked with databases and Business Intelligence.
+I have worked with Salesforce since 2016, on projects for more than 15 companies, including Itaú, XP Investimentos, Heineken, Claro and Raízen. Before that, I worked with databases and Business Intelligence (BI), administering MySQL Cluster and working with Pentaho. I also hold an MBA in BI.
 
 ## Technologies
 
 - **Salesforce:** Apex, LWC, Aura, SOQL, Experience Cloud
-- **Data:** SQL, ETL, data warehousing
+- **Data:** SQL, MySQL Cluster, Pentaho, ETL, data warehousing
 - **Also:** Python, JavaScript, Linux, Docker, ESP32
 
 ## Personal projects
