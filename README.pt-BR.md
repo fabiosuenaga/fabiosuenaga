@@ -14,7 +14,9 @@ Trabalho com Salesforce desde 2016 e participei de projetos para mais de 15 empr
 
 ## Projetos pessoais
 
-O código destes é privado:
+- **[De Olho no 156](https://fabiosuenaga.github.io/curitiba-156/)** ([código](https://github.com/fabiosuenaga/curitiba-156)): painel independente dos pedidos feitos à prefeitura de Curitiba pela Central 156, por regional e por bairro: quantos são, sobre o quê, quanto tempo levam para ter resposta e onde ficam parados. Feito em Python com dados abertos da prefeitura, do IBGE e do IPPUC, e atualizado toda semana pelo GitHub Actions.
+
+O código dos projetos abaixo é privado:
 
 - **Plataforma conectada para carros (em desenvolvimento):** um ESP32 central funciona como hub: lê os dados do carro pela rede CAN e os transmite por Bluetooth Low Energy (BLE) aos dispositivos ligados a ele. Já tenho em Python a leitura e a análise dos dados, com painel web configurável.
 - **Memória para agentes de IA:** ambiente que dá a assistentes como o Claude Code acesso a notas pessoais, com busca por significado e automações.

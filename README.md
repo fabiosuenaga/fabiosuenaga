@@ -14,7 +14,9 @@ I have worked with Salesforce since 2016, on projects for more than 15 companies
 
 ## Personal projects
 
-The code for these is private:
+- **[De Olho no 156](https://fabiosuenaga.github.io/curitiba-156/)** ([code](https://github.com/fabiosuenaga/curitiba-156)): an independent dashboard of the requests people make to Curitiba's city hall through the 156 service line, by region and neighbourhood: how many, about what, how long they take to get an answer and where they get stuck. Built in Python on open data from the city, IBGE and IPPUC, and updated every week by GitHub Actions.
+
+The code for the ones below is private:
 
 - **Connected car platform (in development):** a central ESP32 acts as a hub: it reads the car's data from the CAN bus and sends it over Bluetooth Low Energy (BLE) to the devices connected to it. The data reading and analysis already work in Python, with a configurable web dashboard.
 - **Memory for AI agents:** an environment that gives assistants such as Claude Code access to personal notes, with semantic search and automations.
